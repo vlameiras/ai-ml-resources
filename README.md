@@ -386,3 +386,7 @@ PRs with additional resources or suggestions are much welcome!
 - [PrivateGPT](https://github.com/imartinez/privateGPT) - Interact privately with your documents using the power of LLMs, 100% privately, no data leaves your execution environment.
 - [LocalAI](https://github.com/go-skynet/LocalAI) - Self-hosted, community-driven, local OpenAI-compatible API.
 
+
+
+### Text to Speech
+- [TTSKit](https://ttskit.com/) - Free browser-based text-to-speech with local processing and WAV export.
