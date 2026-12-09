@@ -166,7 +166,7 @@ PRs with additional resources or suggestions are much welcome!
 - [Code Interpreter API](https://github.com/shroominic/codeinterpreter-api) - Open-source implementation of ChatGPT Code Interpreter.
 - [Unsloth](https://github.com/unslothai/unsloth) - Framework for fine-tuning Large Language Models.
 - [Pezzo](https://github.com/pezzolabs/pezzo) - Developer-first LLMOps platform to streamline prompt design and version management.
-- [Lunary](https://github.com/lunary-ai/lunary) - Production toolkit for LLMs focusing on observability and evaluations.
+- [Uncoil](https://github.com/Uncoil-dev/Uncoil) - Open-source (MIT) tracing for AI agents and LLM apps: step-by-step runs, the step that failed, and cost per run.
 - [Ludwig](https://github.com/ludwig-ai/ludwig) - Low-code framework for building custom AI models.
 - [Langroid](https://github.com/langroid/langroid) - Lightweight Python framework to build LLM-powered applications.
 - [LLMware](https://github.com/llmware-ai/llmware) - Unified framework for developing LLM-based application patterns.
